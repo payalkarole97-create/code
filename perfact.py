@@ -6,3 +6,4 @@ for i in range( 2 ,num):
     else:
         print("Prime")
     
+    n jkjnn huhuh 
